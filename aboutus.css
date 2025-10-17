@@ -1,0 +1,69 @@
+    /* Navbar styling */
+    .navbar {
+      background: linear-gradient(90deg, #0066ff, #00ccff);
+    }
+
+    .navbar-brand {
+      font-weight: bold;
+      color: white !important;
+      font-size: 1.5rem;
+    }
+
+    .nav-link {
+      color: white !important;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .nav-link:hover {
+      color: #000 !important;
+    }
+
+    /* Hamburger icon animation */
+    .navbar-toggler {
+      border: none;
+      outline: none;
+    }
+
+    .navbar-toggler .bar {
+      display: block;
+      width: 25px;
+      height: 3px;
+      margin: 5px auto;
+      transition: all 0.3s ease-in-out;
+      background-color: white;
+    }
+
+    .navbar-toggler.active .bar:nth-child(2) {
+      opacity: 0;
+    }
+
+    .navbar-toggler.active .bar:nth-child(1) {
+      transform: translateY(8px) rotate(45deg);
+    }
+
+    .navbar-toggler.active .bar:nth-child(3) {
+      transform: translateY(-8px) rotate(-45deg);
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
